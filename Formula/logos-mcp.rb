@@ -1,28 +1,28 @@
 class LogosMcp < Formula
   desc "Cross-tool memory and continuity for AI coding agents, over MCP"
   homepage "https://github.com/Coder8124/logos"
-  version "0.5.9"
+  version "0.5.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Coder8124/logos/releases/download/v0.5.9/logos_v0.5.9_darwin_arm64.tar.gz"
-      sha256 "3b039162a50560852290c8482f17d2e26e8968b7a5a32a11bf0a3c11363a9a75"
+      url "https://github.com/Coder8124/logos/releases/download/v0.5.10/logos_v0.5.10_darwin_arm64.tar.gz"
+      sha256 "d7694b04946b59d769830f75b6e23b78f71396ed80ef8995c92d5d4ea2b6555a"
     end
     on_intel do
-      url "https://github.com/Coder8124/logos/releases/download/v0.5.9/logos_v0.5.9_darwin_amd64.tar.gz"
-      sha256 "551073884cbb1d112e3a9c57e4f7888a83b21b46f199de110091ea0363b3adcb"
+      url "https://github.com/Coder8124/logos/releases/download/v0.5.10/logos_v0.5.10_darwin_amd64.tar.gz"
+      sha256 "19437cd8a976efa6a79a8ba2696321a0dcd8c0de9bf4580866a7543b6b9e37e0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Coder8124/logos/releases/download/v0.5.9/logos_v0.5.9_linux_arm64.tar.gz"
-      sha256 "2919cb1b10b0c5c8978d1a94d4febc4d641fa09074e3dd178d8bf3468f2a59c9"
+      url "https://github.com/Coder8124/logos/releases/download/v0.5.10/logos_v0.5.10_linux_arm64.tar.gz"
+      sha256 "1d47610836c13e691b56d56bf0fbe8fe02231fbb608513d24602a5588a18868b"
     end
     on_intel do
-      url "https://github.com/Coder8124/logos/releases/download/v0.5.9/logos_v0.5.9_linux_amd64.tar.gz"
-      sha256 "42be49d521f0c24c1a0ccac579c6d1953febf2badc684056f45ff28155fcedfd"
+      url "https://github.com/Coder8124/logos/releases/download/v0.5.10/logos_v0.5.10_linux_amd64.tar.gz"
+      sha256 "457b33d4282a05581143db58f58fc07c9ed640fed050bbc0e24ca11d32f16830"
     end
   end
 
